@@ -42,6 +42,9 @@ Once the package is imported, you’ll find the new menu items for managing fold
 1. Choose the folder you wish to reset.
 2. Reset Icon: Go to `Assets > Mineral > Reset Icon`. This will restore the folder’s icon to the default Unity icon.
 
+![image](https://github.com/user-attachments/assets/27b32c06-b3c5-4db7-a801-a54d48e42b3d)
+
+
 ---
 
 ## CustomizationOptions
