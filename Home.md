@@ -4,6 +4,7 @@ Welcome to the **Unity-Custom-Folder-Icons Wiki**! This Unity editor extension a
 
 - **[Installation](#installation)**
 - **[Usage](#usage)**
+- **[Customization Options](#customizationOptions)**
 
 ---
 
@@ -40,3 +41,14 @@ Once the package is imported, you’ll find the new menu items for managing fold
 ### Select a Folder: 
 1. Choose the folder you wish to reset.
 2. Reset Icon: Go to `Assets > Mineral > Reset Icon`. This will restore the folder’s icon to the default Unity icon.
+
+---
+
+## CustomizationOptions
+
+### Folder Icon Storage
+* **Data Path**: Custom icon data is saved in a JSON file located at `Assets/CustomFolderIcons/Data/MineralData.txt`. This file stores icon preferences, ensuring that custom icons persist between Unity sessions.
+
+### Adding New Icon
+To add new icon :
+1. Place New Icons: Save new icon sprites in the `Assets/CustomFolderIcons/Icons` folder.
